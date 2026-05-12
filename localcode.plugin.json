@@ -1,0 +1,8 @@
+{
+  "name": "tamagotchi-pet",
+  "version": "1.0.0",
+  "description": "A no-death terminal pet for LocalCode with coins, shop, toys and mini games.",
+  "author": "chatgpt",
+  "tools": ["pet_status"],
+  "commands": ["/pet"]
+}
